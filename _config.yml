@@ -1,4 +1,3 @@
-
 title: "Welcome"
 tag_text: "Welcome"
 
@@ -27,4 +26,5 @@ exclude:
   - vendor
 
 sass:
+  sass_dir: _sass
   style: compressed
