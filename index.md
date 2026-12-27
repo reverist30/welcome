@@ -19,6 +19,7 @@ title: Welcome
 </div>
 
 <div class="content-section" id="about">
+
   <h2>About This Website</h2>
 
   <p>
@@ -38,9 +39,11 @@ title: Welcome
     <li>Information about this website</li>
     <li>Links to my online presence</li>
   </ul>
+
 </div>
 
 <div class="contact-section">
+
   <h2>Thanks for visiting!</h2>
 
   <p>Feel free to explore my GitHub profile.</p>
@@ -48,4 +51,5 @@ title: Welcome
   <a href="https://github.com/reverist30">
     Visit my GitHub profile
   </a>
+
 </div>
