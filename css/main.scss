@@ -2,8 +2,6 @@
 ---
 ---
 
-@charset "utf-8";
-
 /* Original Biscuit theme styles */
 @import 'normalize';
 @import 'biscuit';
@@ -18,17 +16,22 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
+/* Main container */
+.container {
+  max-width: 700px;
+}
+
 /* Welcome section */
 .welcome-section {
   text-align: center;
-  padding: 100px 20px 90px;
+  padding: 75px 25px;
   background: #ffffff;
   border-radius: 12px;
-  margin: 35px auto;
+  margin: 35px auto 65px;
 }
 
 .eyebrow {
-  color: #888888;
+  color: #999999;
   font-size: 12px;
   letter-spacing: 3px;
   font-weight: 600;
@@ -48,11 +51,10 @@ body {
   font-size: 17px;
 }
 
-/* Button */
 .welcome-button {
   display: inline-block;
   background: #333333;
-  color: white;
+  color: #ffffff;
   padding: 13px 26px;
   border-radius: 5px;
   text-decoration: none;
@@ -61,21 +63,22 @@ body {
 
 .welcome-button:hover {
   background: #666666;
-  color: white;
+  color: #ffffff;
+  text-decoration: none;
 }
 
 /* Content sections */
 .content-section,
 .contact-section {
   max-width: 650px;
-  margin: 65px auto;
+  margin: 55px auto;
   line-height: 1.9;
 }
 
 .content-section h2,
 .contact-section h2 {
   color: #333333;
-  font-size: 25px;
+  font-size: 24px;
   margin-bottom: 18px;
 }
 
@@ -92,7 +95,7 @@ body {
 /* Mobile layout */
 @media (max-width: 600px) {
   .welcome-section {
-    padding: 65px 15px;
+    padding: 55px 15px;
   }
 
   .welcome-section h1 {
@@ -101,6 +104,6 @@ body {
 
   .content-section,
   .contact-section {
-    margin: 45px 15px;
+    margin: 40px 15px;
   }
 }
