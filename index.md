@@ -4,9 +4,7 @@ title: Welcome
 ---
 
 <div class="welcome-section">
-  <p class="eyebrow">A LITTLE WEBSITE ON THE INTERNET</p>
-
-  <h1>Welcome!</h1>
+    <h1>Welcome!</h1>
 
   <p class="intro">
     Hello and welcome to my website.
